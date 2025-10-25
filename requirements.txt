@@ -1,0 +1,23 @@
+# Paper Intelligence System - Python Dependencies
+
+# Core dependencies
+pyyaml>=6.0
+
+# MCP Server dependencies
+mcp>=1.0.0
+
+# Optional: For PDF metadata extraction
+# PyPDF2>=3.0.0
+# pdfplumber>=0.10.0
+
+# Optional: For API-based metadata retrieval
+# requests>=2.31.0
+
+# Optional: For semantic search (Phase 2)
+# sentence-transformers>=2.2.0
+# faiss-cpu>=1.7.4
+# lancedb>=0.3.0
+
+# Optional: For LLM integration
+# openai>=1.0.0
+# anthropic>=0.7.0
